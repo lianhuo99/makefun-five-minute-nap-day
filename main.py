@@ -9,7 +9,8 @@ import os
 
 # Five minutes ballooning to 47 is the whole holiday: a timer
 # everyone has set, a wake-up everyone has lived, and a warm
-# excuse to call it tradition. 108 characters, name included.
+# excuse to call it tradition. Name plus celebration in one
+# line, 108 characters, inside the 140-character gate.
 ENTRY = 'National Five-Minute Nap Day: set a timer for five minutes, wake up 47 minutes later, and call it tradition.'
 
 
